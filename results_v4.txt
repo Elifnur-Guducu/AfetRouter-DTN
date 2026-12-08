@@ -1,0 +1,5 @@
+== E) sinifa gore kopya hakki (SOS/OK/GEN), 5 tohum ==
+Spray and Wait 6     SOS=153+-5  GEN=459  teslim=%64.3+-1.2  overhead=7.4
+AfetRouter 6/6/6     SOS=171+-6  GEN=457  teslim=%67.4+-1.2  overhead=7.1
+AfetRouter 12/6/6    SOS=200+-5  GEN=456  teslim=%69.5+-1.1  overhead=8.3
+AfetRouter 12/6/3    SOS=200+-5  GEN=368  teslim=%62.9+-1.2  overhead=6.7

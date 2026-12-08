@@ -1,0 +1,21 @@
+== A) ust sinir: Epidemic, sinirsiz tampon ve TTL ==
+v2_snw        SOS=160 OK=245 GEN=460 delivery_prob: 0.6514 overhead_ratio: 7.3283 
+v2_afet       SOS=179 OK=275 GEN=456 delivery_prob: 0.6852 overhead_ratio: 6.9681 
+v3_ub         SOS=192 OK=284 GEN=557 delivery_prob: 0.7779 overhead_ratio: 90.5605 
+== B) mesaj boyutu (SOS ve OK boyutu degisiyor) ==
+v2_snw        SOS=160 OK=245 GEN=460 delivery_prob: 0.6514 overhead_ratio: 7.3283 
+v2_afet       SOS=179 OK=275 GEN=456 delivery_prob: 0.6852 overhead_ratio: 6.9681 
+v3_snw_m50k   SOS=149 OK=237 GEN=443 delivery_prob: 0.6242 overhead_ratio: 7.6357 
+v3_afet_m50k  SOS=181 OK=275 GEN=399 delivery_prob: 0.6438 overhead_ratio: 7.4012 
+v3_snw_m500k  SOS=88 OK=127 GEN=303 delivery_prob: 0.3901 overhead_ratio: 12.0154 
+v3_afet_m500k SOS=148 OK=101 GEN=107 delivery_prob: 0.2681 overhead_ratio: 14.1096 
+== C) kopya sayisi (AfetRouter, 6 = onceki sonuc) ==
+v3_afet_c3    SOS=139 OK=206 GEN=360 delivery_prob: 0.5309 overhead_ratio: 3.6553 
+v2_afet       SOS=179 OK=275 GEN=456 delivery_prob: 0.6852 overhead_ratio: 6.9681 
+v3_afet_c12   SOS=201 OK=305 GEN=489 delivery_prob: 0.7492 overhead_ratio: 13.7256 
+== D) 5 rastgelelik tohumu, ortalama +- std ==
+Epidemic         SOS=130+-3  teslim=%43.1+-1.0  olu=0+-0
+Spray and Wait   SOS=153+-5  teslim=%64.3+-1.2  olu=0+-0
+AfetRouter       SOS=171+-6  teslim=%67.4+-1.2  olu=0+-0
+pil250 sabit5    SOS=164+-8  teslim=%64.3+-1.4  olu=0+-0
+pil250 pacing    SOS=170+-7  teslim=%66.5+-1.2  olu=25+-5

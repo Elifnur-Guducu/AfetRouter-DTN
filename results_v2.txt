@@ -1,0 +1,31 @@
+== B) oncelik parcalari (v2) ==
+v2_snw       SOS=160 OK=245 GEN=460 delivery_prob: 0.6514 overhead_ratio: 7.3283 
+v2_a1        SOS=160 OK=247 GEN=457 delivery_prob: 0.6506 overhead_ratio: 7.3391 
+v2_a2        SOS=181 OK=273 GEN=457 delivery_prob: 0.6860 overhead_ratio: 6.9583 
+v2_afet      SOS=179 OK=275 GEN=456 delivery_prob: 0.6852 overhead_ratio: 6.9681 
+== C) tampon boyutu (v2) ==
+v2_snw_b1M   SOS=81 OK=116 GEN=188 delivery_prob: 0.2899 overhead_ratio: 15.7169 
+v2_afet_b1M  SOS=180 OK=275 GEN=178 delivery_prob: 0.4767 overhead_ratio: 9.5782 
+v2_snw_b2M   SOS=121 OK=178 GEN=318 delivery_prob: 0.4646 overhead_ratio: 10.2642 
+v2_afet_b2M  SOS=180 OK=275 GEN=311 delivery_prob: 0.5768 overhead_ratio: 8.2663 
+v2_snw       SOS=160 OK=245 GEN=460 delivery_prob: 0.6514 overhead_ratio: 7.3283 
+v2_afet      SOS=179 OK=275 GEN=456 delivery_prob: 0.6852 overhead_ratio: 6.9681 
+== D) sinirli pil (v2) ==
+-- pil 150 --
+v2_b150_f2   SOS=92 OK=130 GEN=234 delivery_prob: 0.3434 overhead_ratio: 8.2675 olu=126
+v2_b150_f5   SOS=176 OK=263 GEN=437 delivery_prob: 0.6596 overhead_ratio: 7.2078 olu=1
+v2_b150_f10  SOS=163 OK=249 GEN=412 delivery_prob: 0.6205 overhead_ratio: 7.6383 olu=0
+v2_b150_ad   SOS=165 OK=258 GEN=410 delivery_prob: 0.6273 overhead_ratio: 7.4466 olu=8
+v2_b150_pc   SOS=172 OK=268 GEN=434 delivery_prob: 0.6581 overhead_ratio: 7.1968 olu=33
+-- pil 250 --
+v2_b250_f2   SOS=169 OK=261 GEN=433 delivery_prob: 0.6498 overhead_ratio: 7.2352 olu=7
+v2_b250_f5   SOS=177 OK=263 GEN=437 delivery_prob: 0.6604 overhead_ratio: 7.2007 olu=0
+v2_b250_f10  SOS=163 OK=249 GEN=412 delivery_prob: 0.6205 overhead_ratio: 7.6383 olu=0
+v2_b250_ad   SOS=177 OK=264 GEN=437 delivery_prob: 0.6611 overhead_ratio: 7.1970 olu=0
+v2_b250_pc   SOS=179 OK=272 GEN=448 delivery_prob: 0.6770 overhead_ratio: 7.0378 olu=18
+-- pil 400 --
+v2_b400_f2   SOS=179 OK=268 GEN=450 delivery_prob: 0.6755 overhead_ratio: 7.0513 olu=0
+v2_b400_f5   SOS=177 OK=263 GEN=437 delivery_prob: 0.6604 overhead_ratio: 7.2007 olu=0
+v2_b400_f10  SOS=163 OK=249 GEN=412 delivery_prob: 0.6205 overhead_ratio: 7.6383 olu=0
+v2_b400_ad   SOS=181 OK=270 GEN=444 delivery_prob: 0.6739 overhead_ratio: 7.0547 olu=0
+v2_b400_pc   SOS=178 OK=272 GEN=460 delivery_prob: 0.6852 overhead_ratio: 6.9538 olu=1
